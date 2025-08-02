@@ -1,0 +1,48 @@
+{
+  "name": "goscraper-windows",
+  "displayName": "Goscraper Windows - Moshi Moshi",
+  "description": "Lead generation and email automation tool optimized for Windows",
+  "version": "2.0.0",
+  "publisher": "Moshi Moshi",
+  "keywords": ["lead generation", "email scraping", "business automation", "windows"],
+  "categories": ["Business", "Productivity", "Marketing"],
+  "main": "google.py",
+  "scripts": {
+    "setup": "setup.bat",
+    "start": "launch.bat",
+    "setup-ps": "powershell -ExecutionPolicy Bypass -File setup.ps1",
+    "start-ps": "powershell -ExecutionPolicy Bypass -File launch.ps1"
+  },
+  "requirements": {
+    "python": ">=3.8",
+    "os": "Windows 10/11",
+    "chrome": "latest"
+  },
+  "apis": {
+    "groq": {
+      "required": true,
+      "url": "https://console.groq.com/",
+      "description": "AI content generation"
+    },
+    "serpapi": {
+      "required": true,
+      "url": "https://serpapi.com/",
+      "description": "Business search and data extraction"
+    }
+  },
+  "features": [
+    "Automated business discovery",
+    "Email extraction from websites",
+    "AI-powered content generation",
+    "Personalized email creation",
+    "Windows-optimized performance",
+    "Batch processing capabilities",
+    "Export to CSV",
+    "SMTP email sending"
+  ],
+  "support": {
+    "windows": "10, 11, Server 2019/2022",
+    "browsers": "Chrome (required), Edge, Firefox",
+    "architecture": "x64 (recommended), x86"
+  }
+}
